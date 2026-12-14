@@ -1,8 +1,7 @@
 name: Merk Dependabot-PR
 
-# pull_request_target gir skrivetilgang uten å sjekke ut eller kjøre kode fra PR-en.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
 
 permissions: {}
